@@ -1,0 +1,300 @@
+{
+  "FrenzGems": 1.008,
+  "reapergamble": 0.71,
+  "BrodyCalls": 0.739,
+  "jadendegens": 0.54,
+  "mad_apes_gambles": 1.103,
+  "DegensCabal": 0.984,
+  "MaybachGambleCalls": 1.28,
+  "eveesL": 0.772,
+  "spidersjournal": 1.298,
+  "explorer_gems": 1.313,
+  "ChairmanDN1": 0.787,
+  "robogems": 1.007,
+  "AnimeGems": 1.547,
+  "CarnagecallsGambles": 1.891,
+  "slingoorioyaps": 0.378,
+  "DoxxedChannel": 0.825,
+  "ALSTEIN_GEMCLUB": 0.607,
+  "DegenSeals": 0.665,
+  "Luca_Apes": 0.975,
+  "MaybachCalls": 1.223,
+  "leoclub69": 1.222,
+  "markdegens": 1.176,
+  "veigarcalls": 1.331,
+  "gubbinscalls": 1.183,
+  "OnyxxGambles": 0.967,
+  "Carnagecalls": 1.173,
+  "chiggajogambles": 1.272,
+  "CryptoChefCooks": 0.649,
+  "olympeqg": 0.982,
+  "Archerrgambles": 1.855,
+  "papicall": 1.249,
+  "kweensjournal": 1.402,
+  "BossmanCallsOfficial": 1.009,
+  "batman_gem": 0.689,
+  "x666calls": 0.876,
+  "venom_gambles": 0.28,
+  "bagcalls": 0.965,
+  "sadcatgamble": 1.101,
+  "CatfishcallsbyPoe": 1.065,
+  "zcallz": 1.535,
+  "ryoshigamble": 1.344,
+  "ZAGREBIAN": 1.154,
+  "OnyxxGems": 0.453,
+  "ghastlygems": 0.727,
+  "KittysKasino": 0.71,
+  "fakepumpsbynumer0": 0.884,
+  "letswinallgems": 1.156,
+  "bat_gamble": 1.052,
+  "maythouscalls": 0.204,
+  "_computed_at": 1796707019.884146,
+  "_reconstructed_from": "paper_trades kol_score/kol_win_rate 30d (Jul-5 file lost); tokens_called assumed 10",
+  "_kol_details": {
+    "FrenzGems": {
+      "score": 1.008,
+      "raw_hit_rate": 0.2395,
+      "tokens_called": 10
+    },
+    "reapergamble": {
+      "score": 0.71,
+      "raw_hit_rate": 0.1687,
+      "tokens_called": 10
+    },
+    "BrodyCalls": {
+      "score": 0.739,
+      "raw_hit_rate": 0.1755,
+      "tokens_called": 10
+    },
+    "jadendegens": {
+      "score": 0.54,
+      "raw_hit_rate": 0.1282,
+      "tokens_called": 10
+    },
+    "mad_apes_gambles": {
+      "score": 1.103,
+      "raw_hit_rate": 0.2621,
+      "tokens_called": 10
+    },
+    "DegensCabal": {
+      "score": 0.984,
+      "raw_hit_rate": 0.2337,
+      "tokens_called": 10
+    },
+    "MaybachGambleCalls": {
+      "score": 1.28,
+      "raw_hit_rate": 0.3041,
+      "tokens_called": 10
+    },
+    "eveesL": {
+      "score": 0.772,
+      "raw_hit_rate": 0.1835,
+      "tokens_called": 10
+    },
+    "spidersjournal": {
+      "score": 1.298,
+      "raw_hit_rate": 0.3084,
+      "tokens_called": 10
+    },
+    "explorer_gems": {
+      "score": 1.313,
+      "raw_hit_rate": 0.3118,
+      "tokens_called": 10
+    },
+    "ChairmanDN1": {
+      "score": 0.787,
+      "raw_hit_rate": 0.187,
+      "tokens_called": 10
+    },
+    "robogems": {
+      "score": 1.007,
+      "raw_hit_rate": 0.2392,
+      "tokens_called": 10
+    },
+    "AnimeGems": {
+      "score": 1.547,
+      "raw_hit_rate": 0.3676,
+      "tokens_called": 10
+    },
+    "CarnagecallsGambles": {
+      "score": 1.891,
+      "raw_hit_rate": 0.4492,
+      "tokens_called": 10
+    },
+    "slingoorioyaps": {
+      "score": 0.378,
+      "raw_hit_rate": 0.0899,
+      "tokens_called": 10
+    },
+    "DoxxedChannel": {
+      "score": 0.825,
+      "raw_hit_rate": 0.1959,
+      "tokens_called": 10
+    },
+    "ALSTEIN_GEMCLUB": {
+      "score": 0.607,
+      "raw_hit_rate": 0.1441,
+      "tokens_called": 10
+    },
+    "DegenSeals": {
+      "score": 0.665,
+      "raw_hit_rate": 0.158,
+      "tokens_called": 10
+    },
+    "Luca_Apes": {
+      "score": 0.975,
+      "raw_hit_rate": 0.2316,
+      "tokens_called": 10
+    },
+    "MaybachCalls": {
+      "score": 1.223,
+      "raw_hit_rate": 0.2905,
+      "tokens_called": 10
+    },
+    "leoclub69": {
+      "score": 1.222,
+      "raw_hit_rate": 0.2903,
+      "tokens_called": 10
+    },
+    "markdegens": {
+      "score": 1.176,
+      "raw_hit_rate": 0.2792,
+      "tokens_called": 10
+    },
+    "veigarcalls": {
+      "score": 1.331,
+      "raw_hit_rate": 0.3162,
+      "tokens_called": 10
+    },
+    "gubbinscalls": {
+      "score": 1.183,
+      "raw_hit_rate": 0.2809,
+      "tokens_called": 10
+    },
+    "OnyxxGambles": {
+      "score": 0.967,
+      "raw_hit_rate": 0.2296,
+      "tokens_called": 10
+    },
+    "Carnagecalls": {
+      "score": 1.173,
+      "raw_hit_rate": 0.2786,
+      "tokens_called": 10
+    },
+    "chiggajogambles": {
+      "score": 1.272,
+      "raw_hit_rate": 0.3021,
+      "tokens_called": 10
+    },
+    "CryptoChefCooks": {
+      "score": 0.649,
+      "raw_hit_rate": 0.1542,
+      "tokens_called": 10
+    },
+    "olympeqg": {
+      "score": 0.982,
+      "raw_hit_rate": 0.2332,
+      "tokens_called": 10
+    },
+    "Archerrgambles": {
+      "score": 1.855,
+      "raw_hit_rate": 0.4407,
+      "tokens_called": 10
+    },
+    "papicall": {
+      "score": 1.249,
+      "raw_hit_rate": 0.2966,
+      "tokens_called": 10
+    },
+    "kweensjournal": {
+      "score": 1.402,
+      "raw_hit_rate": 0.3329,
+      "tokens_called": 10
+    },
+    "BossmanCallsOfficial": {
+      "score": 1.009,
+      "raw_hit_rate": 0.2397,
+      "tokens_called": 10
+    },
+    "batman_gem": {
+      "score": 0.689,
+      "raw_hit_rate": 0.1636,
+      "tokens_called": 10
+    },
+    "x666calls": {
+      "score": 0.876,
+      "raw_hit_rate": 0.2081,
+      "tokens_called": 10
+    },
+    "venom_gambles": {
+      "score": 0.28,
+      "raw_hit_rate": 0.0664,
+      "tokens_called": 10
+    },
+    "bagcalls": {
+      "score": 0.965,
+      "raw_hit_rate": 0.2293,
+      "tokens_called": 10
+    },
+    "sadcatgamble": {
+      "score": 1.101,
+      "raw_hit_rate": 0.2614,
+      "tokens_called": 10
+    },
+    "CatfishcallsbyPoe": {
+      "score": 1.065,
+      "raw_hit_rate": 0.2531,
+      "tokens_called": 10
+    },
+    "zcallz": {
+      "score": 1.535,
+      "raw_hit_rate": 0.3647,
+      "tokens_called": 10
+    },
+    "ryoshigamble": {
+      "score": 1.344,
+      "raw_hit_rate": 0.3192,
+      "tokens_called": 10
+    },
+    "ZAGREBIAN": {
+      "score": 1.154,
+      "raw_hit_rate": 0.2741,
+      "tokens_called": 10
+    },
+    "OnyxxGems": {
+      "score": 0.453,
+      "raw_hit_rate": 0.1076,
+      "tokens_called": 10
+    },
+    "ghastlygems": {
+      "score": 0.727,
+      "raw_hit_rate": 0.1727,
+      "tokens_called": 10
+    },
+    "KittysKasino": {
+      "score": 0.71,
+      "raw_hit_rate": 0.1688,
+      "tokens_called": 10
+    },
+    "fakepumpsbynumer0": {
+      "score": 0.884,
+      "raw_hit_rate": 0.21,
+      "tokens_called": 10
+    },
+    "letswinallgems": {
+      "score": 1.156,
+      "raw_hit_rate": 0.2747,
+      "tokens_called": 10
+    },
+    "bat_gamble": {
+      "score": 1.052,
+      "raw_hit_rate": 0.2499,
+      "tokens_called": 10
+    },
+    "maythouscalls": {
+      "score": 0.204,
+      "raw_hit_rate": 0.0484,
+      "tokens_called": 10
+    }
+  }
+}

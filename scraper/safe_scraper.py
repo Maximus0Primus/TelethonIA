@@ -795,6 +795,13 @@ _rt_config: dict = {}
 _rt_config_loaded_at: float = 0.0
 RT_COOLDOWN_SECONDS = 1800
 RT_KOL_SCORES_TTL = 3600  # 1 hour
+# v14e.100: RT KOL scores FROZEN. Since the label collapse (week of 28/09) a
+# fresh kol_scorer run only scores ~6 KOLs, and an absent KOL gets score 0 /
+# wr 0 here (up to 28 pts of rt_score) → would silently rewrite the deck.
+# This versioned file (reconstructed from paper_trades.kol_score/kol_win_rate,
+# = the 05/07 table the RT used Jul→Dec) takes precedence while it exists.
+# Delete it to go back to the live kol_scores.json.
+RT_KOL_SCORES_FROZEN = Path(__file__).parent / "kol_scores_rt_frozen.json"
 RT_CONFIG_TTL = 300  # 5 minutes
 
 # v71: KOL WR whitelist + bankroll management
@@ -1146,7 +1153,8 @@ def _rt_load_kol_scores() -> dict:
     if _rt_kol_scores and now - _rt_kol_scores_loaded_at < RT_KOL_SCORES_TTL:
         return _rt_kol_scores
     try:
-        kol_path = Path(__file__).parent / "kol_scores.json"
+        kol_path = (RT_KOL_SCORES_FROZEN if RT_KOL_SCORES_FROZEN.exists()
+                    else Path(__file__).parent / "kol_scores.json")
         if kol_path.exists():
             with open(kol_path, "r") as f:
                 data = json.load(f)
@@ -1165,7 +1173,7 @@ def _rt_load_kol_scores() -> dict:
                     scores[k] = {"score": float(v), "win_rate": 0.0, "total_calls": 0}
             _rt_kol_scores = scores
             _rt_kol_scores_loaded_at = now
-            logger.info("RT: KOL scores loaded (%d KOLs)", len(scores))
+            logger.info("RT: KOL scores loaded (%d KOLs) from %s", len(scores), kol_path.name)
     except Exception as e:
         logger.warning("RT: failed to load kol_scores.json: %s", e)
     return _rt_kol_scores
