@@ -302,15 +302,28 @@ def compute_kol_scores(min_calls: int = 3) -> dict[str, float]:
     return scores
 
 
+# After a failed recompute, don't retry before this delay. Without it a failing
+# query (e.g. 57014 statement timeout) writes no cache → every batch cycle
+# re-runs the full paginated scan: Jul→Dec 2026 = 1.66M calls, 5.3B blocks read,
+# the #1 Supabase Disk IO consumer (v14e.100).
+FAILURE_BACKOFF = 3600
+_last_failure_at: float = 0.0
+
+
 def get_kol_scores() -> dict[str, float]:
     """Get KOL scores (from cache if fresh, recompute otherwise)."""
+    global _last_failure_at
     scores = load_cached_scores()
     if scores is not None:  # empty dict = valid fresh result, not a cache miss
         return scores
+    if time.time() - _last_failure_at < FAILURE_BACKOFF:
+        return {}
     try:
         return compute_kol_scores()
     except Exception as e:
-        logger.warning("Failed to compute KOL scores: %s — using empty scores", e)
+        _last_failure_at = time.time()
+        logger.warning("Failed to compute KOL scores: %s — using empty scores "
+                       "(no retry for %ds)", e, FAILURE_BACKOFF)
         return {}
 
 
